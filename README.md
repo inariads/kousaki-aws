@@ -1,0 +1,2 @@
+# kousaki-aws
+AWS exercices
